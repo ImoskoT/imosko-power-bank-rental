@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+:root { font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #152338; background: #f2f6fb; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+.screen { min-height: 100vh; display: grid; place-items: center; padding: 22px 16px; background: linear-gradient(145deg, #eaf3ff, #f8fbff 55%, #fff8df); }
+.panel { width: 100%; max-width: 440px; background: #fff; padding: 30px 25px; border-radius: 22px; box-shadow: 0 16px 50px rgba(16, 57, 100, .10); }
+.brand { display: flex; align-items: center; gap: 12px; margin-bottom: 30px; }
+.brand-mark { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 14px; background: #0756a5; color: #ffdc42; font-weight: 900; font-size: 28px; }
+.brand h1 { margin: 0; color: #0756a5; letter-spacing: 2px; font-size: 19px; }
+.brand span { color: #6b7b8e; font-size: 10px; letter-spacing: 1.7px; font-weight: 800; }
+h2 { margin: 0 0 8px; font-size: 25px; color: #122b48; }
+.muted { color: #718096; margin: 0 0 24px; font-size: 14px; }
+form { display: grid; gap: 17px; }
+label { display: grid; gap: 8px; color: #34465c; font-size: 13px; font-weight: 700; }
+input { width: 100%; border: 1px solid #dce5ef; border-radius: 11px; padding: 14px 13px; outline: none; color: #152338; background: #fff; }
+input:focus { border-color: #1672c4; box-shadow: 0 0 0 3px rgba(22,114,196,.10); }
+button { border: 0; border-radius: 11px; padding: 14px 16px; font-weight: 750; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+.full { width: 100%; }
+.primary { color: #fff; background: #0756a5; margin-top: 4px; }
+.secondary { color: #0756a5; background: #eaf3ff; }
+.switch { text-align: center; font-size: 13px; color: #718096; margin: 22px 0 0; }
+.link { padding: 0; color: #0756a5; background: transparent; }
+.footnote { color: #8a97a7; font-size: 11px; line-height: 1.5; text-align: center; margin: 20px 0 0; }
+.message { background: #fff8df; border: 1px solid #f4e3a1; color: #6c5410; padding: 11px 12px; border-radius: 10px; font-size: 13px; line-height: 1.5; }
+.tag { display: inline-block; color: #0756a5; background: #eaf3ff; padding: 6px 9px; border-radius: 7px; font-size: 10px; font-weight: 800; letter-spacing: 1px; margin-bottom: 12px; }
+.info { display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #edf1f5; font-size: 13px; }
+.info span { color: #64748b; text-align: right; }
+.notice { background: #fff8df; padding: 13px; border-radius: 10px; color: #6c5410; font-size: 12px; line-height: 1.55; margin: 18px 0; }
+@media (max-width: 380px) { .panel { padding: 25px 19px; } }
