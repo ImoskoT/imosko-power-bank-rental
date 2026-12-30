@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import React, { useEffect, useState } from 'react';';
 import { supabase, configReady } from './supabase';
 
 export default function App() {
